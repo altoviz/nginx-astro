@@ -36,7 +36,7 @@ behaviourally — run it after touching anything in `modules-enabled/` or the `D
 ## Always run the smoke test
 
 ```bash
-docker build --build-arg NGINX_VERSION=1.30.7 -t nginx-astro:stable .
+docker build --build-arg NGINX_VERSION=1.30.8 -t nginx-astro:stable .
 ./test/smoke.sh nginx-astro:stable
 ```
 

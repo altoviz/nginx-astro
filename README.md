@@ -192,7 +192,7 @@ And you can check the behaviour yourself against any build:
 ## Building it yourself
 
 ```console
-docker build --build-arg NGINX_VERSION=1.30.4 -t nginx-astro:stable .
+docker build --build-arg NGINX_VERSION=1.30.8 -t nginx-astro:stable .
 ./test/smoke.sh nginx-astro:stable
 ```
 

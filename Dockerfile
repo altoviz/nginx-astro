@@ -5,9 +5,9 @@
 # There is no official nginx package for either codec: nginx.org/packages/alpine
 # ships only acme, geoip, image-filter, njs, otel, perl and xslt. The modules
 # therefore have to be compiled here, against the exact nginx version that ends
-# up in the runtime stage — a module built for 1.30.7 will not load into 1.31.9.
+# up in the runtime stage — a module built for 1.30.8 will not load into 1.31.10.
 
-ARG NGINX_VERSION=1.30.7
+ARG NGINX_VERSION=1.30.8
 
 # ---------------------------------------------------------------- builder
 # Same nginx version, same Alpine release, same toolchain as the runtime stage.
